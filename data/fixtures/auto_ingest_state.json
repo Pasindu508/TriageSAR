@@ -1,6 +1,6 @@
 {
-  "last_checked_utc": "2026-12-01T20:27:25Z",
-  "checked_until": "2026-12-01",
+  "last_checked_utc": "2026-12-03T01:38:54Z",
+  "checked_until": "2026-12-03",
   "processed": {
     "us7000t1bu": {
       "status": "added",
@@ -19,17 +19,17 @@
     "us6000u4j2": {
       "status": "waiting",
       "reason": "no NISAR interferogram spanning the event published yet",
-      "checked_utc": "2026-12-01T20:24:27Z"
+      "checked_utc": "2026-12-03T01:36:02Z"
     },
     "us6000u214": {
       "status": "waiting",
       "reason": "no NISAR interferogram spanning the event published yet",
-      "checked_utc": "2026-12-01T20:24:27Z"
+      "checked_utc": "2026-12-03T01:36:02Z"
     },
     "us6000u1z5": {
       "status": "waiting",
       "reason": "no NISAR interferogram spanning the event published yet",
-      "checked_utc": "2026-12-01T20:24:27Z"
+      "checked_utc": "2026-12-03T01:36:03Z"
     },
     "us7000sui3": {
       "status": "skipped",
@@ -43,15 +43,15 @@
     },
     "us7000tx16": {
       "status": "retry",
-      "reason": "road extract failed: error: Overpass returned HTTP 502",
+      "reason": "road extract failed: error: Overpass returned no roads for this AOI",
       "event_id": null,
       "granule_id": "NISAR_L2_PR_GUNW_035_030_D_094_036_2000_SH_20261107T071129_20261107T071158_20261119T071129_20261119T071158_P05036_N_F_J_001",
-      "checked_utc": "2026-12-01T20:24:30Z"
+      "checked_utc": "2026-12-03T01:36:40Z"
     },
     "us7000ttxz": {
       "status": "waiting",
       "reason": "no NISAR interferogram spanning the event published yet",
-      "checked_utc": "2026-12-01T20:24:30Z"
+      "checked_utc": "2026-12-03T01:36:41Z"
     },
     "us7000t1cc": {
       "status": "skipped",
@@ -76,14 +76,14 @@
     "us7000twg9": {
       "status": "waiting",
       "reason": "no NISAR interferogram spanning the event published yet",
-      "checked_utc": "2026-12-01T20:25:12Z"
+      "checked_utc": "2026-12-03T01:36:43Z"
     },
     "us6000u4jb": {
       "status": "retry",
-      "reason": "road extract failed: error: Overpass returned no roads for this AOI",
+      "reason": "road extract failed: error: Overpass returned HTTP 502",
       "event_id": null,
       "granule_id": "NISAR_L2_PR_GUNW_033_123_A_170_034_2000_SH_20261020T184401_20261020T184435_20261101T184401_20261101T184429_P05036_N_F_J_001",
-      "checked_utc": "2026-12-01T20:25:59Z"
+      "checked_utc": "2026-12-03T01:36:45Z"
     },
     "us6000tkuc": {
       "status": "skipped",
@@ -100,7 +100,7 @@
       "reason": "road extract failed: error: Overpass returned no roads for this AOI",
       "event_id": null,
       "granule_id": "NISAR_L2_PR_GUNW_033_123_A_170_034_2000_SH_20261020T184401_20261020T184435_20261101T184401_20261101T184429_P05036_N_F_J_001",
-      "checked_utc": "2026-12-01T20:26:48Z"
+      "checked_utc": "2026-12-03T01:38:13Z"
     },
     "us7000ttlm": {
       "status": "waiting",
@@ -133,10 +133,10 @@
     },
     "us6000u3jl": {
       "status": "retry",
-      "reason": "road extract failed: error: Overpass returned no roads for this AOI",
+      "reason": "road extract failed: error: Overpass returned HTTP 502",
       "event_id": null,
       "granule_id": "NISAR_L2_PR_GUNW_030_123_A_171_033_2000_SH_20260914T184434_20260914T184452_20261020T184434_20261020T184453_P05023_N_P_J_001",
-      "checked_utc": "2026-12-01T20:25:11Z"
+      "checked_utc": "2026-12-03T01:36:43Z"
     },
     "us6000u0xi": {
       "status": "added",
@@ -164,7 +164,7 @@
       "reason": "road extract failed: error: Overpass returned no roads for this AOI",
       "event_id": null,
       "granule_id": "NISAR_L2_PR_GUNW_030_123_A_171_033_2000_SH_20260914T184434_20260914T184452_20261020T184434_20261020T184453_P05023_N_P_J_001",
-      "checked_utc": "2026-12-01T20:27:25Z"
+      "checked_utc": "2026-12-03T01:38:54Z"
     },
     "us6000u24c": {
       "status": "added",
@@ -176,25 +176,34 @@
     "us7000tz37": {
       "status": "waiting",
       "reason": "no NISAR interferogram spanning the event published yet",
-      "checked_utc": "2026-12-01T20:26:00Z"
+      "checked_utc": "2026-12-03T01:37:30Z"
     },
     "us6000ud6h": {
       "status": "waiting",
       "reason": "no NISAR interferogram spanning the event published yet",
-      "checked_utc": "2026-12-01T20:24:28Z"
+      "checked_utc": "2026-12-03T01:36:03Z"
     },
     "us6000uee5": {
-      "status": "waiting",
-      "reason": "no NISAR interferogram spanning the event published yet",
-      "checked_utc": "2026-12-01T20:24:27Z"
+      "status": "retry",
+      "reason": "road extract failed: error: Overpass returned no roads for this AOI",
+      "event_id": null,
+      "granule_id": "NISAR_L2_PR_GUNW_036_016_D_062_037_2000_SH_20261118T073517_20261118T073530_20261130T073518_20261130T073531_P05036_N_P_J_001",
+      "checked_utc": "2026-12-03T01:36:02Z"
     },
     "us6000uee7": {
-      "status": "waiting",
-      "reason": "no NISAR interferogram spanning the event published yet",
-      "checked_utc": "2026-12-01T20:26:00Z"
+      "status": "retry",
+      "reason": "road extract failed: error: Overpass returned no roads for this AOI",
+      "event_id": null,
+      "granule_id": "NISAR_L2_PR_GUNW_036_016_D_062_037_2000_SH_20261118T073517_20261118T073530_20261130T073518_20261130T073531_P05036_N_P_J_001",
+      "checked_utc": "2026-12-03T01:37:30Z"
     }
   },
   "runs": [
+    {
+      "utc": "2026-12-03T01:38:54Z",
+      "added": [],
+      "quakes_checked": 22
+    },
     {
       "utc": "2026-12-01T20:27:25Z",
       "added": [],
